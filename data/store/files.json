@@ -1,0 +1,16 @@
+[
+  {
+    "id": "FILE-1781844533565-9QGL7T",
+    "fileName": "images.jpg",
+    "originalName": "images.jpg",
+    "storedName": "FILE-1781844533565-9QGL7T.jpg",
+    "mimeType": "image/jpeg",
+    "size": 25621,
+    "relatedId": "ADV-2026-003",
+    "relatedType": "CLEARANCE_RECEIPT",
+    "source": "ClearanceCenter",
+    "createdAt": "2026-06-19T04:48:53.568Z",
+    "url": "/api/files/FILE-1781844533565-9QGL7T/download",
+    "isImage": true
+  }
+]

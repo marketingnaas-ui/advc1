@@ -1,0 +1,209 @@
+[
+  {
+    "id": "VF-1781844533594-OCR-FAILED-FILE-1781844533565-9QGL7T",
+    "advId": "ADV-2026-003",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "OCR Failed",
+    "fileId": "FILE-1781844533565-9QGL7T",
+    "fileUrl": "/api/files/FILE-1781844533565-9QGL7T/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781843107434-OCR-FAILED-FILE-1781843107414-KPXRJF",
+    "advId": "ADV-2026-011",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "OCR Failed",
+    "fileId": "FILE-1781843107414-KPXRJF",
+    "fileUrl": "/api/files/FILE-1781843107414-KPXRJF/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781843019249-OCR-FAILED-FILE-1781843019233-41UW1L",
+    "advId": "ADV-2026-013",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "OCR Failed",
+    "fileId": "FILE-1781843019233-41UW1L",
+    "fileUrl": "/api/files/FILE-1781843019233-41UW1L/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781842985858-OCR-FAILED-FILE-1781842985567-EOMNZC",
+    "advId": "ADV-2026-011",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "OCR Failed",
+    "fileId": "FILE-1781842985567-EOMNZC",
+    "fileUrl": "/api/files/FILE-1781842985567-EOMNZC/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781842668294-OCR-FAILED-FILE-1781842668225-9Y5PED",
+    "advId": "ADV-2026-012",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "OCR Failed",
+    "fileId": "FILE-1781842668225-9Y5PED",
+    "fileUrl": "/api/files/FILE-1781842668225-9Y5PED/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781842561925-OCR-FILE-1781842561907-U9JESW",
+    "advId": "ADV-2026-012",
+    "clrId": "OCR-DRAFT",
+    "date": "2026-06-19",
+    "type": "OCR_RECEIPT",
+    "fileName": "images.jpg",
+    "status": "Parsed",
+    "fileId": "FILE-1781842561907-U9JESW",
+    "fileUrl": "/api/files/FILE-1781842561907-U9JESW/download",
+    "mimeType": "image/jpeg"
+  },
+  {
+    "id": "VF-1781812169675-1",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-4776",
+    "date": "2026-06-18",
+    "type": "VOUCHER",
+    "fileName": "CLR-2026-4776-Clearance-Voucher.pdf",
+    "status": "Secured"
+  },
+  {
+    "id": "VF-1781812169675-2",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-4776",
+    "date": "2026-06-18",
+    "type": "OCR_DATA",
+    "fileName": "OCR-CLR-2026-4776-Report.json",
+    "status": "Analyzed"
+  },
+  {
+    "id": "VF-1781812169675-REC-0",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-4776",
+    "date": "2026-06-18",
+    "type": "RECEIPT",
+    "fileName": "Daikin_Invoice_Cooling.pdf",
+    "status": "Validated"
+  },
+  {
+    "id": "VF-1781812121321-1",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2296",
+    "date": "2026-06-18",
+    "type": "VOUCHER",
+    "fileName": "CLR-2026-2296-Clearance-Voucher.pdf",
+    "status": "Secured"
+  },
+  {
+    "id": "VF-1781812121321-2",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2296",
+    "date": "2026-06-18",
+    "type": "OCR_DATA",
+    "fileName": "OCR-CLR-2026-2296-Report.json",
+    "status": "Analyzed"
+  },
+  {
+    "id": "VF-1781812121321-REC-0",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2296",
+    "date": "2026-06-18",
+    "type": "RECEIPT",
+    "fileName": "Daikin_Invoice_Cooling.pdf",
+    "status": "Validated"
+  },
+  {
+    "id": "VF-1781809420199-1",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2574",
+    "date": "2026-06-18",
+    "type": "VOUCHER",
+    "fileName": "CLR-2026-2574-Clearance-Voucher.pdf",
+    "status": "Secured"
+  },
+  {
+    "id": "VF-1781809420199-2",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2574",
+    "date": "2026-06-18",
+    "type": "OCR_DATA",
+    "fileName": "OCR-CLR-2026-2574-Report.json",
+    "status": "Analyzed"
+  },
+  {
+    "id": "VF-1781809420199-REC-0",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-2574",
+    "date": "2026-06-18",
+    "type": "RECEIPT",
+    "fileName": "Daikin_Invoice_Cooling.pdf",
+    "status": "Validated"
+  },
+  {
+    "id": "VF-1781809221196-1",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-3872",
+    "date": "2026-06-18",
+    "type": "VOUCHER",
+    "fileName": "CLR-2026-3872-Clearance-Voucher.pdf",
+    "status": "Secured"
+  },
+  {
+    "id": "VF-1781809221196-2",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-3872",
+    "date": "2026-06-18",
+    "type": "OCR_DATA",
+    "fileName": "OCR-CLR-2026-3872-Report.json",
+    "status": "Analyzed"
+  },
+  {
+    "id": "VF-1781809221196-REC-0",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-3872",
+    "date": "2026-06-18",
+    "type": "RECEIPT",
+    "fileName": "Daikin_Invoice_Cooling.pdf",
+    "status": "Validated"
+  },
+  {
+    "id": "VF-1781809016487-1",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-5031",
+    "date": "2026-06-18",
+    "type": "VOUCHER",
+    "fileName": "CLR-2026-5031-Clearance-Voucher.pdf",
+    "status": "Secured"
+  },
+  {
+    "id": "VF-1781809016487-2",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-5031",
+    "date": "2026-06-18",
+    "type": "OCR_DATA",
+    "fileName": "OCR-CLR-2026-5031-Report.json",
+    "status": "Analyzed"
+  },
+  {
+    "id": "VF-1781809016487-REC-0",
+    "advId": "ADV-2026-003",
+    "clrId": "CLR-2026-5031",
+    "date": "2026-06-18",
+    "type": "RECEIPT",
+    "fileName": "Daikin_Invoice_Cooling.pdf",
+    "status": "Validated"
+  }
+]

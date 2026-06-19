@@ -1,0 +1,1467 @@
+{
+  "advances": [
+    {
+      "reqDate": "2026-05-10",
+      "dueDate": "2026-06-09",
+      "empDept": "ฝ่ายปฏิบัติการ",
+      "pIds": [
+        "P001"
+      ],
+      "receipts": [
+        {
+          "vendor": "บริษัท เอสซีจี แมททีเรียลส์ จำกัด",
+          "vatAmount": 2450,
+          "receiptNo": "REC-90321",
+          "whtAmount": 0,
+          "items": [
+            {
+              "qty": 50,
+              "wht": 0,
+              "id": "IT-ADV-2026-001-s1",
+              "price": 350,
+              "category": "C02",
+              "desc": "เหล็กเส้น SD40 ขนาด 12 มม.",
+              "unit": "เส้น",
+              "status": "APPROVED",
+              "vat": 7
+            },
+            {
+              "status": "APPROVED",
+              "vat": 7,
+              "id": "IT-ADV-2026-001-s2",
+              "wht": 0,
+              "qty": 100,
+              "price": 150,
+              "category": "C02",
+              "desc": "ปูนซีเมนต์ปอร์ตแลนด์ ตราช้าง",
+              "unit": "ถุง"
+            }
+          ],
+          "aiFeedback": "สลีปการโอนและชื่อผู้ขาย บจก. เอสซีจี สอดคล้องกัน 100% บิลหลักฐานแสดงสรรพากรสมบูรณ์",
+          "taxId": "0105554001234",
+          "fileName": "SCG_Cement_Steel.pdf",
+          "id": "REC-ADV-2026-001-1",
+          "netTotal": 37450,
+          "date": "2026-05-18",
+          "subtotal": 35000,
+          "status": "APPROVED",
+          "invoiceNo": "SCG-52890",
+          "matchScore": 98
+        }
+      ],
+      "appAmount": 45000,
+      "empName": "สมชาย วงศ์ดี",
+      "items": [
+        {
+          "q": 50,
+          "d": "เหล็กเส้น",
+          "t": 17500,
+          "p": 350,
+          "u": "เส้น"
+        },
+        {
+          "d": "ปูนซีเมนต์",
+          "q": 100,
+          "t": 15000,
+          "p": 150,
+          "u": "ถุง"
+        },
+        {
+          "t": 12500,
+          "q": 5,
+          "d": "ทรายหยาบ",
+          "p": 2500,
+          "u": "คิว"
+        }
+      ],
+      "pName": "งานก่อสร้างอาคาร A",
+      "desc": "ซื้อวัสดุก่อสร้าง เหล็ก ปูน ทราย สำหรับโครงการ A",
+      "reviewStatus": "APPROVED",
+      "pay": {
+        "date": "2026-05-14",
+        "bank": "กสิกรไทย",
+        "slip": "slip_001.jpg",
+        "amount": 45000,
+        "ref": "KTB26051400123"
+      },
+      "catName": "ค่าวัสดุ",
+      "id": "ADV-2026-001",
+      "files": [
+        "ใบเสนอราคา_001.pdf"
+      ],
+      "reviewAuditLogs": [
+        {
+          "action": "APPROVE_RECEIPT",
+          "timestamp": "2026-06-19T03:59:43.725Z",
+          "advId": "ADV-2026-001",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-001-1 ครบทุกรายการ",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781841583725-149"
+        },
+        {
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-001-1 ครบทุกรายการ",
+          "advId": "ADV-2026-001",
+          "timestamp": "2026-06-18T19:48:36.990Z",
+          "action": "APPROVE_RECEIPT",
+          "id": "LOG-1781812116990-727",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)"
+        },
+        {
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781807270294-43",
+          "action": "APPROVE_RECEIPT",
+          "timestamp": "2026-06-18T18:27:50.294Z",
+          "advId": "ADV-2026-001",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-001-1 ครบทุกรายการ"
+        },
+        {
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781807238069-280",
+          "action": "APPROVE_RECEIPT",
+          "timestamp": "2026-06-18T18:27:18.069Z",
+          "advId": "ADV-2026-001",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-001-1 ครบทุกรายการ"
+        },
+        {
+          "id": "LOG-1781805996200-232",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "advId": "ADV-2026-001",
+          "timestamp": "2026-06-18T18:06:36.200Z",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-001-1 ครบทุกรายการ",
+          "action": "APPROVE_RECEIPT"
+        },
+        {
+          "action": "APPROVE_ITEM",
+          "detail": "อนุมัติวัสดุ/บริการ: เหล็กเส้น SD40 ขนาด 12 มม. ยอด ฿17,500",
+          "timestamp": "2026-06-18T17:52:10.092Z",
+          "advId": "ADV-2026-001",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781805130092-863"
+        },
+        {
+          "detail": "อนุมัติเอกสารแนบเลขที่ REC-ADV-2026-001-1 ครบทุกรายการสินค้า",
+          "timestamp": "2026-06-18T17:51:48.652Z",
+          "advId": "ADV-2026-001",
+          "action": "APPROVE_RECEIPT",
+          "id": "LOG-1781805108652-581",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)"
+        },
+        {
+          "detail": "อนุมัติเอกสารแนบเลขที่ REC-ADV-2026-001-1 ครบทุกรายการสินค้า",
+          "advId": "ADV-2026-001",
+          "timestamp": "2026-06-18T17:51:20.369Z",
+          "action": "APPROVE_RECEIPT",
+          "id": "LOG-1781805080369-361",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)"
+        },
+        {
+          "action": "APPROVE_RECEIPT",
+          "advId": "ADV-2026-001",
+          "timestamp": "2026-06-18T17:43:30.264Z",
+          "detail": "อนุมัติเอกสารแนบเลขที่ REC-ADV-2026-001-1 ครบทุกรายการสินค้า",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781804610264-781"
+        },
+        {
+          "advId": "ADV-2026-001",
+          "timestamp": "2026-06-18T17:36:40.753Z",
+          "detail": "ฝ่ายบัญชีเปิดเอกสารและเตรียมวิเคราะห์สอบทาน OCR ด้วยหลักคณิตศาสตร์ประกันภัย",
+          "action": "INITIAL_LOAD",
+          "id": "LOG-SEED-1781804200753",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)"
+        }
+      ],
+      "empId": "U001",
+      "appBy": "U006",
+      "clrAmount": 45000,
+      "appDate": "2026-05-11",
+      "catId": "C02",
+      "clrs": [
+        {
+          "id": "CLR-2026-001",
+          "date": "2026-06-17",
+          "note": "–",
+          "amount": 45000
+        }
+      ],
+      "status": "CLOSED",
+      "amount": 45000
+    },
+    {
+      "reqDate": "2026-05-15",
+      "dueDate": "2026-06-14",
+      "empDept": "ฝ่ายการตลาด",
+      "pIds": [
+        "P002"
+      ],
+      "appAmount": 28500,
+      "empName": "สุดา พงษ์เจริญ",
+      "items": [
+        {
+          "p": 95,
+          "u": "ม.",
+          "t": 19000,
+          "d": "สายไฟ NYY 4x16",
+          "q": 200
+        },
+        {
+          "p": 1900,
+          "u": "ชิ้น",
+          "d": "เบรกเกอร์ 3P 100A",
+          "q": 5,
+          "t": 9500
+        }
+      ],
+      "pName": "โครงการปรับปรุงระบบไฟฟ้า",
+      "desc": "ซื้ออุปกรณ์ไฟฟ้า สายไฟ เบรกเกอร์",
+      "pay": {
+        "slip": "slip_002.jpg",
+        "date": "2026-05-18",
+        "bank": "ไทยพาณิชย์",
+        "amount": 28500,
+        "ref": "SCB26051800456"
+      },
+      "id": "ADV-2026-002",
+      "catName": "ค่าอุปกรณ์",
+      "files": [
+        "ใบเสนอราคา_002.pdf"
+      ],
+      "empId": "U002",
+      "appBy": "U006",
+      "clrAmount": 28500,
+      "appDate": "2026-05-16",
+      "catId": "C04",
+      "clrs": [
+        {
+          "id": "CLR-2026-002",
+          "note": "เคลียร์เต็มจำนวน",
+          "date": "2026-06-05",
+          "amount": 28500
+        }
+      ],
+      "amount": 28500,
+      "status": "CLOSED"
+    },
+    {
+      "appAmount": 72000,
+      "receipts": [
+        {
+          "fileName": "Daikin_Invoice_Cooling.pdf",
+          "netTotal": 75335,
+          "id": "REC-ADV-2026-003-1",
+          "taxId": "0105531002345",
+          "subtotal": 72100,
+          "date": "2026-05-10",
+          "invoiceNo": "DK-2026-891",
+          "matchScore": 95,
+          "status": "PARTIAL",
+          "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+          "receiptNo": "DK-REC-00213",
+          "vatAmount": 5047,
+          "items": [
+            {
+              "vat": 7,
+              "status": "APPROVED",
+              "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+              "unit": "เครื่อง",
+              "qty": 4,
+              "wht": 3,
+              "id": "1",
+              "price": 15100,
+              "category": "C04"
+            },
+            {
+              "status": "PENDING",
+              "vat": 7,
+              "price": 195,
+              "category": "C04",
+              "qty": 60,
+              "wht": 0,
+              "id": "2",
+              "unit": "ม.",
+              "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2"
+            }
+          ],
+          "whtAmount": 1812
+        }
+      ],
+      "items": [
+        {
+          "t": 60000,
+          "d": "เครื่องแอร์ 36000 BTU",
+          "q": 4,
+          "p": 15000,
+          "u": "เครื่อง"
+        },
+        {
+          "p": 200,
+          "u": "ม.",
+          "t": 12000,
+          "d": "ท่อน้ำยา 1/4+1/2",
+          "q": 60
+        }
+      ],
+      "empName": "ประเสริฐ มั่นคง",
+      "reqDate": "2026-04-20",
+      "empDept": "ฝ่ายวิศวกรรม",
+      "dueDate": "2026-05-20",
+      "pIds": [
+        "P003"
+      ],
+      "appBy": "U006",
+      "empId": "U003",
+      "clrs": [
+        {
+          "amount": 75335,
+          "receipts": [
+            {
+              "taxId": "0105531002345",
+              "id": "REC-ADV-2026-003-1",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "netTotal": 75335,
+              "subtotal": 72100,
+              "date": "2026-05-10",
+              "status": "PENDING",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "receiptNo": "DK-REC-00213",
+              "vatAmount": 5047,
+              "items": [
+                {
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "unit": "เครื่อง",
+                  "id": "1",
+                  "qty": 4,
+                  "wht": 3,
+                  "price": 15100,
+                  "category": "C04",
+                  "vat": 7,
+                  "status": "PENDING"
+                },
+                {
+                  "status": "PENDING",
+                  "vat": 7,
+                  "wht": 0,
+                  "id": "2",
+                  "qty": 60,
+                  "category": "C04",
+                  "price": 195,
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "unit": "ม."
+                }
+              ],
+              "whtAmount": 1812
+            }
+          ],
+          "id": "CLR-2026-7953",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "date": "2026-06-18"
+        },
+        {
+          "receipts": [
+            {
+              "vatAmount": 5047,
+              "receiptNo": "DK-REC-00213",
+              "whtAmount": 1812,
+              "items": [
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "unit": "เครื่อง",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "price": 15100,
+                  "category": "C04",
+                  "id": "1",
+                  "qty": 4,
+                  "wht": 3
+                },
+                {
+                  "qty": 60,
+                  "wht": 0,
+                  "id": "2",
+                  "price": 195,
+                  "category": "C04",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "unit": "ม.",
+                  "status": "PENDING",
+                  "vat": 7
+                }
+              ],
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "subtotal": 72100,
+              "date": "2026-05-10",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "status": "PENDING",
+              "id": "REC-ADV-2026-003-1",
+              "netTotal": 75335,
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "taxId": "0105531002345"
+            }
+          ],
+          "id": "CLR-2026-5866",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "amount": 75335,
+          "date": "2026-06-18"
+        },
+        {
+          "date": "2026-06-18",
+          "receipts": [
+            {
+              "vatAmount": 5047,
+              "receiptNo": "DK-REC-00213",
+              "whtAmount": 1812,
+              "items": [
+                {
+                  "status": "PENDING",
+                  "vat": 7,
+                  "qty": 4,
+                  "id": "1",
+                  "wht": 3,
+                  "category": "C04",
+                  "price": 15100,
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "unit": "เครื่อง"
+                },
+                {
+                  "qty": 60,
+                  "wht": 0,
+                  "id": "2",
+                  "price": 195,
+                  "category": "C04",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "unit": "ม.",
+                  "status": "PENDING",
+                  "vat": 7
+                }
+              ],
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "subtotal": 72100,
+              "date": "2026-05-10",
+              "status": "PENDING",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "taxId": "0105531002345",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "id": "REC-ADV-2026-003-1",
+              "netTotal": 75335
+            }
+          ],
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "id": "CLR-2026-7421",
+          "amount": 75335
+        },
+        {
+          "amount": 75335,
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "id": "CLR-2026-6109",
+          "receipts": [
+            {
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "vatAmount": 5047,
+              "receiptNo": "DK-REC-00213",
+              "whtAmount": 1812,
+              "items": [
+                {
+                  "category": "C04",
+                  "price": 15100,
+                  "id": "1",
+                  "qty": 4,
+                  "wht": 3,
+                  "unit": "เครื่อง",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "status": "PENDING",
+                  "vat": 7
+                },
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "unit": "ม.",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "category": "C04",
+                  "price": 195,
+                  "wht": 0,
+                  "id": "2",
+                  "qty": 60
+                }
+              ],
+              "id": "REC-ADV-2026-003-1",
+              "netTotal": 75335,
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "taxId": "0105531002345",
+              "subtotal": 72100,
+              "date": "2026-05-10",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "status": "PENDING"
+            }
+          ],
+          "date": "2026-06-18"
+        },
+        {
+          "amount": 75335,
+          "receipts": [
+            {
+              "items": [
+                {
+                  "category": "C04",
+                  "price": 15100,
+                  "wht": 3,
+                  "id": "1",
+                  "qty": 4,
+                  "unit": "เครื่อง",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "status": "PENDING",
+                  "vat": 7
+                },
+                {
+                  "id": "2",
+                  "wht": 0,
+                  "qty": 60,
+                  "price": 195,
+                  "category": "C04",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "unit": "ม.",
+                  "status": "PENDING",
+                  "vat": 7
+                }
+              ],
+              "whtAmount": 1812,
+              "receiptNo": "DK-REC-00213",
+              "vatAmount": 5047,
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "status": "PENDING",
+              "subtotal": 72100,
+              "date": "2026-05-10",
+              "netTotal": 75335,
+              "id": "REC-ADV-2026-003-1",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "taxId": "0105531002345"
+            }
+          ],
+          "id": "CLR-2026-5031",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "date": "2026-06-18"
+        },
+        {
+          "id": "CLR-2026-3872",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "receipts": [
+            {
+              "taxId": "0105531002345",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "netTotal": 75335,
+              "id": "REC-ADV-2026-003-1",
+              "status": "PENDING",
+              "invoiceNo": "DK-2026-891",
+              "matchScore": 95,
+              "date": "2026-05-10",
+              "subtotal": 72100,
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "items": [
+                {
+                  "unit": "เครื่อง",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "category": "C04",
+                  "price": 15100,
+                  "wht": 3,
+                  "qty": 4,
+                  "id": "1",
+                  "vat": 7,
+                  "status": "PENDING"
+                },
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "unit": "ม.",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "category": "C04",
+                  "price": 195,
+                  "wht": 0,
+                  "id": "2",
+                  "qty": 60
+                }
+              ],
+              "whtAmount": 1812,
+              "receiptNo": "DK-REC-00213",
+              "vatAmount": 5047
+            }
+          ],
+          "amount": 75335,
+          "date": "2026-06-18"
+        },
+        {
+          "receipts": [
+            {
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "vatAmount": 5047,
+              "receiptNo": "DK-REC-00213",
+              "whtAmount": 1812,
+              "items": [
+                {
+                  "status": "PENDING",
+                  "vat": 7,
+                  "qty": 4,
+                  "wht": 3,
+                  "id": "1",
+                  "price": 15100,
+                  "category": "C04",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "unit": "เครื่อง"
+                },
+                {
+                  "unit": "ม.",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "category": "C04",
+                  "price": 195,
+                  "wht": 0,
+                  "qty": 60,
+                  "id": "2",
+                  "vat": 7,
+                  "status": "PENDING"
+                }
+              ],
+              "netTotal": 75335,
+              "id": "REC-ADV-2026-003-1",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "taxId": "0105531002345",
+              "date": "2026-05-10",
+              "subtotal": 72100,
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "status": "PENDING"
+            }
+          ],
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "id": "CLR-2026-2574",
+          "amount": 75335,
+          "date": "2026-06-18"
+        },
+        {
+          "receipts": [
+            {
+              "status": "PENDING",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "date": "2026-05-10",
+              "subtotal": 72100,
+              "taxId": "0105531002345",
+              "netTotal": 75335,
+              "id": "REC-ADV-2026-003-1",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "whtAmount": 1812,
+              "items": [
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "unit": "เครื่อง",
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "category": "C04",
+                  "price": 15100,
+                  "qty": 4,
+                  "id": "1",
+                  "wht": 3
+                },
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "unit": "ม.",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "category": "C04",
+                  "price": 195,
+                  "id": "2",
+                  "qty": 60,
+                  "wht": 0
+                }
+              ],
+              "vatAmount": 5047,
+              "receiptNo": "DK-REC-00213",
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด"
+            }
+          ],
+          "id": "CLR-2026-2296",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "amount": 75335,
+          "date": "2026-06-18"
+        },
+        {
+          "receipts": [
+            {
+              "taxId": "0105531002345",
+              "id": "REC-ADV-2026-003-1",
+              "fileName": "Daikin_Invoice_Cooling.pdf",
+              "netTotal": 75335,
+              "date": "2026-05-10",
+              "subtotal": 72100,
+              "status": "PENDING",
+              "matchScore": 95,
+              "invoiceNo": "DK-2026-891",
+              "vendor": "บริษัท สยาม ไดกิ้น เซลส์ จำกัด",
+              "receiptNo": "DK-REC-00213",
+              "vatAmount": 5047,
+              "items": [
+                {
+                  "wht": 3,
+                  "qty": 4,
+                  "id": "1",
+                  "category": "C04",
+                  "price": 15100,
+                  "desc": "เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU",
+                  "unit": "เครื่อง",
+                  "status": "PENDING",
+                  "vat": 7
+                },
+                {
+                  "vat": 7,
+                  "status": "PENDING",
+                  "desc": "ท่อน้ำยาทองแดงหุ้มฉนวน 1/4+1/2",
+                  "unit": "ม.",
+                  "id": "2",
+                  "qty": 60,
+                  "wht": 0,
+                  "category": "C04",
+                  "price": 195
+                }
+              ],
+              "whtAmount": 1812
+            }
+          ],
+          "id": "CLR-2026-4776",
+          "note": "Reconciliation Clearance: บริษัท สยาม ไดกิ้น เซลส์ จำกัด. OCR Match Score: 95%",
+          "amount": 75335,
+          "date": "2026-06-18"
+        }
+      ],
+      "catId": "C04",
+      "appDate": "2026-04-21",
+      "clrAmount": 72000,
+      "amount": 72000,
+      "status": "WAITING_CLEARANCE",
+      "desc": "ค่าอุปกรณ์ HVAC แอร์ คอยล์ ท่อน้ำยา",
+      "pName": "งานติดตั้งระบบ HVAC",
+      "pay": {
+        "slip": "slip_003.jpg",
+        "bank": "กรุงเทพ",
+        "date": "2026-04-25",
+        "ref": "BBL26042500789",
+        "amount": 72000
+      },
+      "reviewStatus": "REJECTED_PARTIAL",
+      "id": "ADV-2026-003",
+      "catName": "ค่าอุปกรณ์",
+      "reviewAuditLogs": [
+        {
+          "action": "APPROVE_ITEM",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-19T04:02:10.008Z",
+          "detail": "อนุมัติ: เครื่องปรับอากาศ Daikin Wall Type 36,000 BTU ฿60,400",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781841730008-785"
+        },
+        {
+          "action": "APPROVE_RECEIPT",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-003-1 ครบทุกรายการ",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-18T18:53:55.117Z",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781808835117-233"
+        },
+        {
+          "id": "LOG-1781807721255-783",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-18T18:35:21.255Z",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-003-1 ครบทุกรายการ",
+          "action": "APPROVE_RECEIPT"
+        },
+        {
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781807359801-768",
+          "action": "APPROVE_ITEM",
+          "detail": "อนุมัติ: เครื่องแอร์ Daikin 36000 BTU ฿60,000",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-18T18:29:19.801Z"
+        },
+        {
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781807090759-575",
+          "action": "APPROVE_RECEIPT",
+          "detail": "อนุมัติใบเสร็จ REC-ADV-2026-003-1 ครบทุกรายการ",
+          "timestamp": "2026-06-18T18:24:50.759Z",
+          "advId": "ADV-2026-003"
+        },
+        {
+          "action": "APPROVE_RECEIPT",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-18T17:52:59.323Z",
+          "detail": "อนุมัติเอกสารแนบเลขที่ REC-ADV-2026-003-1 ครบทุกรายการสินค้า",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-1781805179323-834"
+        },
+        {
+          "id": "LOG-SEED-1781804578266",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "advId": "ADV-2026-003",
+          "timestamp": "2026-06-18T17:42:58.266Z",
+          "detail": "ฝ่ายบัญชีเปิดเอกสารและเตรียมวิเคราะห์สอบทาน OCR ด้วยหลักคณิตศาสตร์ประกันภัย",
+          "action": "INITIAL_LOAD"
+        }
+      ],
+      "files": [
+        "ใบเสนอราคา_003.pdf"
+      ]
+    },
+    {
+      "catName": "ค่าแรง",
+      "id": "ADV-2026-004",
+      "reviewAuditLogs": [
+        {
+          "timestamp": "2026-06-18T18:24:55.004Z",
+          "advId": "ADV-2026-004",
+          "detail": "ฝ่ายบัญชีเปิดเอกสารและเตรียมวิเคราะห์สอบทาน",
+          "action": "INITIAL_LOAD",
+          "id": "LOG-SEED-1781807095004",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)"
+        }
+      ],
+      "files": [],
+      "desc": "ค่าแรงงานก่อสร้างฐานราก เดือนเมษายน",
+      "pName": "งานก่อสร้างอาคาร A",
+      "reviewStatus": "PENDING",
+      "pay": {
+        "bank": "กสิกรไทย",
+        "date": "2026-04-05",
+        "slip": "slip_004.jpg",
+        "ref": "KTB26040500321",
+        "amount": 33000
+      },
+      "clrs": [
+        {
+          "amount": 33000,
+          "note": "–",
+          "id": "CLR-2026-004",
+          "date": "2026-06-17"
+        }
+      ],
+      "catId": "C01",
+      "clrAmount": 33000,
+      "appDate": "2026-04-02",
+      "status": "CLOSED",
+      "amount": 33000,
+      "appBy": "U006",
+      "empId": "U001",
+      "pIds": [
+        "P001"
+      ],
+      "reqDate": "2026-04-01",
+      "empDept": "ฝ่ายปฏิบัติการ",
+      "dueDate": "2026-05-01",
+      "appAmount": 33000,
+      "receipts": [
+        {
+          "matchScore": 89,
+          "invoiceNo": "INV-004",
+          "status": "PENDING",
+          "subtotal": 30690,
+          "date": "2026-06-12",
+          "fileName": "ThaiWatsadu_Receipt.jpg",
+          "id": "REC-ADV-2026-004-default",
+          "netTotal": 33000,
+          "taxId": "1234567890123",
+          "aiFeedback": "บิลเงินสดมียอดสุทธิตรงตามสเกลที่โอนจากเบิกเงินทดรอง",
+          "whtAmount": 0,
+          "items": [
+            {
+              "price": 30690,
+              "category": "C01",
+              "qty": 1,
+              "id": "IT-ADV-2026-004-it1",
+              "wht": 0,
+              "unit": "ชุด",
+              "desc": "ค่าแรงงานก่อสร้างฐานราก เดือนเมษายน",
+              "status": "PENDING",
+              "vat": 7
+            }
+          ],
+          "vatAmount": 2148,
+          "receiptNo": "RC-004",
+          "vendor": "บจก. ไทวัสดุ ค้าปลีกก่อสร้างอาคาร"
+        }
+      ],
+      "items": [
+        {
+          "t": 22500,
+          "q": 15,
+          "d": "ค่าแรงฝีมือ",
+          "p": 1500,
+          "u": "วัน"
+        },
+        {
+          "t": 10500,
+          "d": "ค่าแรงไม่มีฝีมือ",
+          "q": 15,
+          "p": 700,
+          "u": "วัน"
+        }
+      ],
+      "empName": "สมชาย วงศ์ดี"
+    },
+    {
+      "pIds": [
+        "P005"
+      ],
+      "empDept": "ฝ่ายขาย",
+      "dueDate": "2026-07-15",
+      "reqDate": "2026-06-15",
+      "items": [
+        {
+          "p": 4500,
+          "u": "ใบ",
+          "t": 9000,
+          "d": "ค่าตั๋วเครื่องบิน",
+          "q": 2
+        },
+        {
+          "d": "ค่าที่พัก 3 คืน",
+          "q": 3,
+          "t": 6000,
+          "p": 2000,
+          "u": "คืน"
+        },
+        {
+          "p": 3500,
+          "u": "เที่ยว",
+          "d": "ค่าเดินทางในเมือง",
+          "q": 1,
+          "t": 3500
+        }
+      ],
+      "empName": "อนุชา ศรีสว่าง",
+      "appAmount": 18500,
+      "files": [
+        "ใบจองตั๋ว.pdf"
+      ],
+      "id": "ADV-2026-005",
+      "catName": "ค่าเดินทาง",
+      "pay": {
+        "ref": "KTB26061700005",
+        "amount": 18500,
+        "slip": "slip_new.jpg",
+        "bank": "กสิกรไทย",
+        "date": "2026-06-17"
+      },
+      "desc": "ค่าเดินทาง ค่าที่พัก สำรวจหน้างานเชียงใหม่",
+      "pName": "งานเดินสายเคเบิล",
+      "status": "WAITING_CLEARANCE",
+      "amount": 18500,
+      "clrs": [],
+      "catId": "C03",
+      "appDate": "2026-06-17",
+      "clrAmount": 0,
+      "appBy": "U006",
+      "empId": "U005"
+    },
+    {
+      "catName": "ค่าอุปกรณ์",
+      "id": "ADV-2026-006",
+      "files": [
+        "ใบเสนอราคา_006.pdf"
+      ],
+      "pName": "โครงการซ่อมบำรุงท่อ",
+      "desc": "ซื้ออุปกรณ์ซ่อมแซมท่อน้ำ",
+      "pay": {
+        "ref": "KTB26031500654",
+        "amount": 15000,
+        "bank": "กรุงไทย",
+        "date": "2026-03-15",
+        "slip": "slip_006.jpg"
+      },
+      "appDate": "2026-03-11",
+      "clrAmount": 12800,
+      "clrs": [
+        {
+          "amount": 12800,
+          "date": "2026-04-05",
+          "note": "คืนส่วนต่าง 2,200 บาท",
+          "id": "CLR-2026-006"
+        }
+      ],
+      "catId": "C04",
+      "status": "CLOSED",
+      "amount": 15000,
+      "empId": "U004",
+      "appBy": "U006",
+      "pIds": [
+        "P004"
+      ],
+      "reqDate": "2026-03-10",
+      "dueDate": "2026-04-09",
+      "empDept": "ฝ่ายบัญชี",
+      "appAmount": 15000,
+      "empName": "วิภา ทองสุข",
+      "items": [
+        {
+          "p": 450,
+          "u": "ท่อน",
+          "q": 20,
+          "d": "ท่อ PVC 4นิ้ว",
+          "t": 9000
+        },
+        {
+          "p": 75,
+          "u": "ชิ้น",
+          "q": 40,
+          "d": "ข้อต่อท่อ",
+          "t": 3000
+        },
+        {
+          "p": 250,
+          "u": "กระป๋อง",
+          "d": "กาวต่อท่อ",
+          "q": 4,
+          "t": 1000
+        }
+      ]
+    },
+    {
+      "appBy": "U006",
+      "empId": "U002",
+      "amount": 56000,
+      "status": "WAITING_CLEARANCE",
+      "catId": "C02",
+      "clrs": [],
+      "appDate": "2026-06-15",
+      "clrAmount": 0,
+      "pay": {
+        "bank": "กสิกรไทย",
+        "date": "2026-06-17",
+        "slip": "slip_new.jpg",
+        "ref": "KTB26061700007",
+        "amount": 56000
+      },
+      "desc": "วัสดุไฟฟ้าเพิ่มเติม คอนดิท ท่อร้อยสาย",
+      "pName": "โครงการปรับปรุงระบบไฟฟ้า",
+      "files": [
+        "ใบเสนอราคา_007.pdf"
+      ],
+      "catName": "ค่าวัสดุ",
+      "id": "ADV-2026-007",
+      "items": [
+        {
+          "d": "ท่อคอนดิท 1นิ้ว",
+          "q": 200,
+          "t": 19000,
+          "p": 95,
+          "u": "ท่อน"
+        },
+        {
+          "d": "ท่อร้อยสาย EMT",
+          "q": 100,
+          "t": 22000,
+          "p": 220,
+          "u": "ท่อน"
+        },
+        {
+          "q": 100,
+          "d": "ข้อต่อ",
+          "t": 15000,
+          "p": 150,
+          "u": "ชิ้น"
+        }
+      ],
+      "empName": "สุดา พงษ์เจริญ",
+      "appAmount": 56000,
+      "empDept": "ฝ่ายการตลาด",
+      "dueDate": "2026-07-14",
+      "reqDate": "2026-06-14",
+      "pIds": [
+        "P002"
+      ]
+    },
+    {
+      "empDept": "ฝ่ายวิศวกรรม",
+      "dueDate": "2026-07-01",
+      "reqDate": "2026-06-01",
+      "pIds": [
+        "P003"
+      ],
+      "rejReason": "ยอดเกินงบประมาณโครงการ",
+      "items": [
+        {
+          "p": 28000,
+          "u": "ชุด",
+          "t": 84000,
+          "q": 3,
+          "d": "คอมเพรสเซอร์ Daikin 5TR"
+        },
+        {
+          "d": "น้ำยา R32",
+          "q": 15,
+          "t": 11000,
+          "p": 733,
+          "u": "กิโล"
+        }
+      ],
+      "empName": "ประเสริฐ มั่นคง",
+      "appAmount": 0,
+      "pay": null,
+      "desc": "ชุดคอมเพรสเซอร์ทดแทน (ไม่อนุมัติ – เกินงบ)",
+      "pName": "งานติดตั้งระบบ HVAC",
+      "files": [
+        "ใบเสนอราคา_008.pdf"
+      ],
+      "id": "ADV-2026-008",
+      "catName": "ค่าอุปกรณ์",
+      "appBy": null,
+      "empId": "U003",
+      "status": "REJECTED",
+      "amount": 95000,
+      "clrs": [],
+      "catId": "C04",
+      "appDate": null,
+      "clrAmount": 0
+    },
+    {
+      "pay": {
+        "bank": "ออมสิน",
+        "date": "2026-05-10",
+        "slip": "slip_009.jpg",
+        "amount": 22000,
+        "ref": "GSB26051000987"
+      },
+      "reviewStatus": "PENDING",
+      "pName": "งานเดินสายเคเบิล",
+      "desc": "สายเคเบิล CAT6 และอุปกรณ์เครือข่าย",
+      "files": [
+        "ใบเสนอราคา_009.pdf"
+      ],
+      "reviewAuditLogs": [
+        {
+          "id": "LOG-SEED-1781804586920",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "advId": "ADV-2026-009",
+          "timestamp": "2026-06-18T17:43:06.920Z",
+          "detail": "ฝ่ายบัญชีเปิดเอกสารและเตรียมวิเคราะห์สอบทาน OCR ด้วยหลักคณิตศาสตร์ประกันภัย",
+          "action": "INITIAL_LOAD"
+        }
+      ],
+      "catName": "ค่าวัสดุ",
+      "id": "ADV-2026-009",
+      "empId": "U005",
+      "appBy": "U006",
+      "amount": 22000,
+      "status": "WAITING_CLEARANCE",
+      "appDate": "2026-05-06",
+      "clrAmount": 0,
+      "catId": "C02",
+      "clrs": [],
+      "dueDate": "2026-06-04",
+      "empDept": "ฝ่ายขาย",
+      "reqDate": "2026-05-05",
+      "pIds": [
+        "P005"
+      ],
+      "empName": "อนุชา ศรีสว่าง",
+      "items": [
+        {
+          "p": 20,
+          "u": "ม.",
+          "q": 500,
+          "d": "สาย CAT6 UTP",
+          "t": 10000
+        },
+        {
+          "p": 15,
+          "u": "ชิ้น",
+          "d": "ปลั๊ก RJ45",
+          "q": 200,
+          "t": 3000
+        },
+        {
+          "p": 4500,
+          "u": "ตู้",
+          "d": "ตู้ Rack 9U",
+          "q": 2,
+          "t": 9000
+        }
+      ],
+      "receipts": [
+        {
+          "aiFeedback": "บิลเงินสดมีรายละเอียดรายการสินค้า และจำนวนยอดสุทธิรวมตรงตามสเกลที่โอนจากเบิกเงินทดรอง",
+          "items": [
+            {
+              "status": "PENDING",
+              "vat": 7,
+              "wht": 0,
+              "qty": 1,
+              "id": "IT-ADV-2026-009-it1",
+              "category": "C02",
+              "price": 20460,
+              "desc": "สายเคเบิล CAT6 และอุปกรณ์เครือข่าย",
+              "unit": "ชุด"
+            }
+          ],
+          "whtAmount": 0,
+          "receiptNo": "RC-009",
+          "vatAmount": 1432,
+          "vendor": "บจก. ไทวัสดุ ค้าปลีกก่อสร้างอาคาร",
+          "matchScore": 89,
+          "invoiceNo": "INV-009",
+          "status": "PENDING",
+          "date": "2026-06-12",
+          "subtotal": 20460,
+          "fileName": "ThaiWatsadu_Receipt.jpg",
+          "netTotal": 22000,
+          "id": "REC-ADV-2026-009-default",
+          "taxId": "1234567890123"
+        }
+      ],
+      "appAmount": 22000
+    },
+    {
+      "desc": "ค่าเดินทางตรวจงาน เดือนมิถุนายน",
+      "pName": "งานก่อสร้างอาคาร A",
+      "pay": {
+        "date": "2026-06-19",
+        "bank": "กสิกรไทย",
+        "slip": "03_ใบเสร็จรับเงิน_ใบกำกับภาษีอย่างย่อ-scaled.jpg",
+        "slipFileId": "FILE-1781842078777-2I22IR",
+        "amount": 12000,
+        "slipUrl": "/api/files/FILE-1781842078777-2I22IR/download",
+        "mimeType": "image/jpeg",
+        "ref": "PAY-42078788"
+      },
+      "id": "ADV-2026-010",
+      "catName": "ค่าเดินทาง",
+      "files": [],
+      "appBy": "U006",
+      "empId": "U001",
+      "catId": "C03",
+      "clrs": [],
+      "clrAmount": 0,
+      "appDate": "2026-06-17",
+      "amount": 12000,
+      "status": "WAITING_CLEARANCE",
+      "reqDate": "2026-06-17",
+      "empDept": "ฝ่ายปฏิบัติการ",
+      "dueDate": "2026-07-17",
+      "pIds": [
+        "P001"
+      ],
+      "appAmount": 12000,
+      "items": [
+        {
+          "q": 1,
+          "d": "ค่าน้ำมัน",
+          "t": 8000,
+          "p": 8000,
+          "u": "เดือน"
+        },
+        {
+          "p": 4000,
+          "u": "เดือน",
+          "q": 1,
+          "d": "ค่าทางด่วน",
+          "t": 4000
+        }
+      ],
+      "empName": "สมชาย วงศ์ดี"
+    },
+    {
+      "pay": {
+        "slip": "slip_new.jpg",
+        "bank": "กสิกรไทย",
+        "date": "2026-06-17",
+        "ref": "KTB26061700011",
+        "amount": 455
+      },
+      "desc": "หเหเ, ",
+      "pName": "โครงการปรับปรุงระบบไฟฟ้า",
+      "files": [],
+      "id": "ADV-2026-011",
+      "catName": "ค่าแรง",
+      "appBy": "U006",
+      "empId": "U005",
+      "amount": 455,
+      "status": "WAITING_CLEARANCE",
+      "catId": "C01",
+      "clrs": [],
+      "clrAmount": 0,
+      "appDate": "2026-06-17",
+      "empDept": "ฝ่ายขาย",
+      "dueDate": "2026-07-17",
+      "reqDate": "2026-06-17",
+      "pIds": [
+        "P002",
+        "P005",
+        "P004",
+        "P001"
+      ],
+      "items": [
+        {
+          "u": "ชุด",
+          "p": 232,
+          "id": 1,
+          "d": "หเหเ",
+          "q": 1,
+          "t": 232,
+          "cat": "C01"
+        },
+        {
+          "id": 2,
+          "p": 223,
+          "u": "ชุด",
+          "cat": "C01",
+          "t": 223,
+          "q": 1,
+          "d": ""
+        }
+      ],
+      "empName": "อนุชา ศรีสว่าง",
+      "appAmount": 455
+    },
+    {
+      "appAmount": 575,
+      "receipts": [],
+      "items": [
+        {
+          "d": "754y",
+          "q": 1,
+          "t": 575,
+          "cat": "C01",
+          "p": 575,
+          "u": "ชุด",
+          "id": 1
+        }
+      ],
+      "empName": "สุดา พงษ์เจริญ",
+      "reqDate": "2026-06-17",
+      "empDept": "ฝ่ายการตลาด",
+      "dueDate": "2026-07-17",
+      "pIds": [
+        "P002",
+        "P003"
+      ],
+      "appBy": "U006",
+      "empId": "U002",
+      "catId": "C01",
+      "clrs": [],
+      "appDate": "2026-06-17",
+      "clrAmount": 0,
+      "status": "WAITING_CLEARANCE",
+      "amount": 575,
+      "desc": "754y",
+      "pName": "โครงการปรับปรุงระบบไฟฟ้า",
+      "pay": {
+        "slip": "images.jpg",
+        "bank": "ไทยพาณิชย์",
+        "date": "2026-06-19",
+        "mimeType": "image/jpeg",
+        "ref": "PAY-42515925",
+        "slipFileId": "FILE-1781842515918-K8SB4L",
+        "amount": 575,
+        "slipUrl": "/api/files/FILE-1781842515918-K8SB4L/download"
+      },
+      "reviewStatus": "PENDING",
+      "catName": "ค่าแรง",
+      "id": "ADV-2026-012",
+      "files": []
+    },
+    {
+      "empDept": "ฝ่ายปฏิบัติการ",
+      "dueDate": "2026-07-17",
+      "reqDate": "2026-06-17",
+      "pIds": [
+        "P002"
+      ],
+      "items": [
+        {
+          "t": 324,
+          "cat": "C01",
+          "d": "ุ-ภุไภุ",
+          "q": 1,
+          "id": 1,
+          "p": 324,
+          "u": "ชุด"
+        }
+      ],
+      "empName": "สมชาย วงศ์ดี",
+      "appAmount": 324,
+      "receipts": [
+        {
+          "netTotal": 324,
+          "fileName": "ThaiWatsadu_Receipt.jpg",
+          "id": "REC-ADV-2026-013-default",
+          "taxId": "1234567890123",
+          "invoiceNo": "INV-013",
+          "matchScore": 89,
+          "status": "PENDING",
+          "subtotal": 301,
+          "date": "2026-06-12",
+          "vendor": "บจก. ไทวัสดุ ค้าปลีกก่อสร้างอาคาร",
+          "aiFeedback": "บิลเงินสดมียอดสุทธิตรงตามสเกลที่โอนจากเบิกเงินทดรอง",
+          "whtAmount": 0,
+          "items": [
+            {
+              "unit": "ชุด",
+              "desc": "ุ-ภุไภุ",
+              "category": "C01",
+              "price": 301,
+              "wht": 0,
+              "qty": 1,
+              "id": "IT-ADV-2026-013-it1",
+              "vat": 7,
+              "status": "PENDING"
+            }
+          ],
+          "vatAmount": 21,
+          "receiptNo": "RC-013"
+        }
+      ],
+      "pay": {
+        "slipFileId": "FILE-1781842099533-OCZDO0",
+        "slipUrl": "/api/files/FILE-1781842099533-OCZDO0/download",
+        "amount": 324,
+        "mimeType": "image/jpeg",
+        "ref": "PAY-42099539",
+        "slip": "03_ใบเสร็จรับเงิน_ใบกำกับภาษีอย่างย่อ-scaled.jpg",
+        "date": "2026-06-19",
+        "bank": "กสิกรไทย"
+      },
+      "reviewStatus": "PENDING",
+      "desc": "ุ-ภุไภุ",
+      "pName": "โครงการปรับปรุงระบบไฟฟ้า",
+      "reviewAuditLogs": [
+        {
+          "action": "INITIAL_LOAD",
+          "advId": "ADV-2026-013",
+          "timestamp": "2026-06-19T04:08:31.451Z",
+          "detail": "ฝ่ายบัญชีเปิดเอกสารและเตรียมวิเคราะห์สอบทาน",
+          "user": "วิภา ทองสุข (ฝ่ายบัญชี)",
+          "id": "LOG-SEED-1781842111451"
+        }
+      ],
+      "files": [],
+      "id": "ADV-2026-013",
+      "catName": "ค่าแรง",
+      "appBy": "U006",
+      "empId": "U001",
+      "amount": 324,
+      "status": "WAITING_CLEARANCE",
+      "clrs": [],
+      "catId": "C01",
+      "clrAmount": 0,
+      "appDate": "2026-06-17"
+    }
+  ],
+  "settings": {
+    "auditLog": true,
+    "autoOCR": true,
+    "lineNotif": true,
+    "emailNotif": true,
+    "overdueAlert": true
+  }
+}

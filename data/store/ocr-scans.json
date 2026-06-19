@@ -1,0 +1,117 @@
+[
+  {
+    "id": "OCR-1781844533594",
+    "advId": "ADV-2026-003",
+    "fileId": "FILE-1781844533565-9QGL7T",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781844533565-9QGL7T/download",
+    "mimeType": "image/jpeg",
+    "parsedAt": "2026-06-19T04:48:53.594Z",
+    "source": "GEMINI",
+    "status": "FAILED",
+    "errorMessage": "GEMINI_API_KEY is not configured. Add a real key to .env and restart the server before running OCR."
+  },
+  {
+    "id": "OCR-1781843107434",
+    "advId": "ADV-2026-011",
+    "fileId": "FILE-1781843107414-KPXRJF",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781843107414-KPXRJF/download",
+    "mimeType": "image/jpeg",
+    "parsedAt": "2026-06-19T04:25:07.434Z",
+    "source": "GEMINI",
+    "status": "FAILED",
+    "errorMessage": "GEMINI_API_KEY is not configured. Add a real key to .env and restart the server before running OCR."
+  },
+  {
+    "id": "OCR-1781843019249",
+    "advId": "ADV-2026-013",
+    "fileId": "FILE-1781843019233-41UW1L",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781843019233-41UW1L/download",
+    "mimeType": "image/jpeg",
+    "parsedAt": "2026-06-19T04:23:39.249Z",
+    "source": "GEMINI",
+    "status": "FAILED",
+    "errorMessage": "GEMINI_API_KEY is not configured. Add a real key to .env and restart the server before running OCR."
+  },
+  {
+    "id": "OCR-1781842985858",
+    "advId": "ADV-2026-011",
+    "fileId": "FILE-1781842985567-EOMNZC",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781842985567-EOMNZC/download",
+    "mimeType": "image/jpeg",
+    "parsedAt": "2026-06-19T04:23:05.858Z",
+    "source": "GEMINI",
+    "status": "FAILED",
+    "errorMessage": "GEMINI_API_KEY is not configured. Add a real key to .env and restart the server before running OCR."
+  },
+  {
+    "id": "OCR-1781842668294",
+    "advId": "ADV-2026-012",
+    "fileId": "FILE-1781842668225-9Y5PED",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781842668225-9Y5PED/download",
+    "mimeType": "image/jpeg",
+    "parsedAt": "2026-06-19T04:17:48.294Z",
+    "source": "GEMINI",
+    "status": "FAILED",
+    "errorMessage": "GEMINI_API_KEY is not configured. Add a real key to .env and restart the server before running OCR."
+  },
+  {
+    "id": "OCR-1781842561925",
+    "advId": "ADV-2026-012",
+    "fileId": "FILE-1781842561907-U9JESW",
+    "fileName": "images.jpg",
+    "fileUrl": "/api/files/FILE-1781842561907-U9JESW/download",
+    "mimeType": "image/jpeg",
+    "receiptId": "REC-UPLOAD-1781842561925",
+    "parsedAt": "2026-06-19T04:16:01.925Z",
+    "source": "GEMINI",
+    "status": "PARSED",
+    "matchScore": 100,
+    "data": {
+      "id": "REC-UPLOAD-1781842561925",
+      "vendor": "บริษัท ไทวัสดุ จำกัด สาขาบางนา",
+      "taxId": "0105559025907",
+      "invoiceNo": "IV-307028",
+      "receiptNo": "REC-840005",
+      "date": "2026-06-19",
+      "items": [
+        {
+          "id": "ITEM-1781842561925-0",
+          "desc": "ท่อ PVC อุตสาหกรรมตราช้าง ขนาด 3 นิ้ว ชั้น 8.5",
+          "qty": 15,
+          "unit": "ท่อน",
+          "price": 220,
+          "vat": 7,
+          "wht": 0,
+          "category": "C02",
+          "status": "PENDING"
+        },
+        {
+          "id": "ITEM-1781842561925-1",
+          "desc": "ข้อต่อสามทางหนาพิเศษเกรดวิศวกรรม",
+          "qty": 10,
+          "unit": "ตัว",
+          "price": 50,
+          "vat": 7,
+          "wht": 0,
+          "category": "C02",
+          "status": "PENDING"
+        }
+      ],
+      "subtotal": 3800,
+      "vatAmount": 266,
+      "whtAmount": 0,
+      "netTotal": 4066,
+      "matchScore": 100,
+      "fileName": "images.jpg",
+      "fileId": "FILE-1781842561907-U9JESW",
+      "fileUrl": "/api/files/FILE-1781842561907-U9JESW/download",
+      "mimeType": "image/jpeg",
+      "status": "PENDING"
+    }
+  }
+]
